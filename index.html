@@ -1,32 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Stranger Chat — Official Website (M/s. WinterApplications)</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stranger Chat — Legal, Privacy &amp; Safety (M/s. WinterApplications)</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; color: #1e293b; background: #f8fafc; }
-    .card { background: #ffffff; border-radius: 14px; padding: 28px; box-shadow: 0 2px 12px rgba(15,23,42,0.06); }
-    h1 { color: #0f172a; margin-top: 0; }
-    .badge { display: inline-block; background: #eef2ff; color: #4338ca; padding: 4px 10px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; margin-bottom: 12px; }
-    .links { display: grid; gap: 10px; margin-top: 20px; }
-    .links a { display: block; padding: 12px 16px; border-radius: 10px; background: #f1f5f9; color: #0f172a; text-decoration: none; font-weight: 600; }
-    .links a:hover { background: #e2e8f0; }
-    .footer { margin-top: 24px; font-size: 0.88rem; color: #64748b; }
+    :root { --bg: #FAF6F9; --card: #FFFFFF; --ink: #2A0F2B; --muted: #5C4660; --accent: #E1386C; --border: #EADFE8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; padding: 24px 16px 48px; }
+    main { max-width: 680px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 32px 28px; }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.5px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    .card-link { display: block; text-decoration: none; color: inherit; background: #FAF0F5; border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; margin: 12px 0; transition: border-color .15s; }
+    .card-link:hover { border-color: var(--accent); }
+    .card-link strong { display: block; font-size: 16px; color: var(--accent); margin-bottom: 3px; }
+    .card-link span { font-size: 14px; color: var(--muted); }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
   </style>
 </head>
 <body>
-  <div class="card">
-    <span class="badge">18+ Anonymous Chat · Android</span>
-    <h1>Stranger Chat</h1>
-    <p>Official legal, safety, and support portal for <strong>Stranger Chat</strong> (<code>com.winterapplications.strangerchat</code>), owned and operated by <strong>M/s. WinterApplications</strong>.</p>
-    <div class="links">
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="account-deletion.html">Account &amp; Data Deletion Instructions</a>
-      <a href="child-safety-standards.html">Child Safety Standards (CSAM Policy)</a>
-      <a href="mailto:winterapplications@gmail.com">Support &amp; Grievance Contact: winterapplications@gmail.com</a>
+  <main>
+    <h1>Stranger Chat — Legal &amp; Safety</h1>
+    <div class="meta">
+      <strong>Package:</strong> <code>com.winterapplications.strangerchat</code><br />
+      <strong>Developer / Owner:</strong> M/s. WinterApplications &nbsp;|&nbsp; <a href="mailto:winterapplications@gmail.com" style="color:var(--accent);">winterapplications@gmail.com</a>
     </div>
-    <p class="footer">&copy; 2026 M/s. WinterApplications. All rights reserved.</p>
-  </div>
+
+    <a class="card-link" href="./privacy-policy.html">
+      <strong>Privacy Policy &amp; Terms of Use</strong>
+      <span>How Stranger Chat collects, protects, retains, and deletes data (including 18+ rules &amp; Freepik attribution).</span>
+    </a>
+
+    <a class="card-link" href="./delete-account.html">
+      <strong>Account &amp; Data Deletion</strong>
+      <span>Step-by-step instructions to delete your account inside the app or by email, plus retention details.</span>
+    </a>
+
+    <a class="card-link" href="./child-safety.html">
+      <strong>Child Safety Standards (CSAE)</strong>
+      <span>Zero-tolerance CSAM/CSAE standards, in-app reporting tools, law-enforcement compliance, and contact details.</span>
+    </a>
+
+    <footer>
+      &copy; 2026 M/s. WinterApplications. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>

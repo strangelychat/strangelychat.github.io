@@ -1,77 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — Stranger Chat (M/s. WinterApplications)</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; Terms — Stranger Chat (M/s. WinterApplications)</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 820px; margin: 0 auto; padding: 28px 20px; line-height: 1.65; color: #1e293b; background: #f8fafc; }
-    .card { background: #ffffff; border-radius: 14px; padding: 28px; box-shadow: 0 2px 12px rgba(15,23,42,0.06); }
-    h1 { color: #0f172a; margin-top: 0; }
-    h2 { color: #1e293b; margin-top: 26px; font-size: 1.15rem; }
-    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 20px; }
-    ul { padding-left: 20px; }
-    a { color: #4f46e5; }
+    :root { --bg: #FAF6F9; --card: #FFFFFF; --ink: #2A0F2B; --muted: #5C4660; --accent: #E1386C; --border: #EADFE8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; padding: 24px 16px 48px; }
+    main { max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 32px 28px; }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.5px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { margin: 26px 0 8px; font-size: 18px; color: var(--accent); }
+    p, li { font-size: 15px; color: var(--ink); }
+    ul { padding-left: 20px; margin: 8px 0; }
+    a { color: var(--accent); }
+    .box { background: #FAF0F5; border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 8px; margin: 14px 0; font-size: 14px; }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Privacy Policy — Stranger Chat</h1>
-    <p class="meta">Owner: <strong>M/s. WinterApplications</strong> · Policy Version: 2026-v2 · Effective: December 24, 2026 · Contact: <a href="mailto:winterapplications@gmail.com">winterapplications@gmail.com</a></p>
+  <main>
+    <h1>Privacy Policy &amp; Terms of Use</h1>
+    <div class="meta">
+      <strong>App:</strong> Stranger Chat (<code>com.winterapplications.strangerchat</code>)<br />
+      <strong>Developer / Owner:</strong> M/s. WinterApplications<br />
+      <strong>Effective Date:</strong> December 28, 2026 &nbsp;|&nbsp; <strong>Version:</strong> 2026-v3
+    </div>
 
-    <p>Stranger Chat is an 18+ anonymous chat, voice, and video communication application owned and operated by <strong>M/s. WinterApplications</strong>. This policy explains what data we collect, how it is used, how long it is kept, and how you can delete it.</p>
+    <div class="box">
+      <strong>Age Requirement:</strong> Stranger Chat is strictly for adults aged <strong>18 years and older</strong>. We do not knowingly collect data from anyone under 18.
+    </div>
 
     <h2>1. Information We Collect</h2>
     <ul>
-      <li><strong>Account &amp; Profile Details:</strong> Chosen username, gender (M/F), age in years (18+), preferred language, optional short bio, selected avatar face, and optional voice intro (only if you record and publish one).</li>
-      <li><strong>Email (Optional — Long-Term Accounts Only):</strong> Used solely for login, account preservation across devices, and 8-digit OTP password reset. Short-Term accounts do not collect an email.</li>
-      <li><strong>Device Identifier Hash:</strong> A one-way SHA-256 hash used to bind a Short-Term account to one device for recovery and to enforce community safety bans (10 reports free / 100 reports subscribed, or severe violations).</li>
-      <li><strong>Optional Location (Foreground Only):</strong> Your location/area remains blank unless you enter it or tap Nearby with GPS permission. Only coarse (~1 km rounded) coordinates and general locality name are shared for Nearby discovery. Precise GPS is collected <em>only</em> if permission was granted and our automated safety bot detects a severe CSAM, trafficking, or illegal-crime violation.</li>
-      <li><strong>Messages &amp; Media:</strong> Text messages and optional attachments (photos, videos, voice notes, documents up to 10 MB). Media is encrypted end-to-end (ECDH + AES-256-GCM) and relayed temporarily before deletion, with a 48-hour expiry.</li>
-      <li><strong>Call Audio/Video:</strong> Live 1:1 audio/video streams are relayed in real time during active calls and are not recorded.</li>
-      <li><strong>Safety &amp; Moderation Data:</strong> Reports submitted by users (including a snapshot of reported content/metadata for admin review) and Help &amp; Support chat messages sent to the owner/admin.</li>
+      <li><strong>Profile &amp; Account Data:</strong> Username, gender, age (18+), native language, optional bio, optional location/area text, selected avatar or uploaded profile photo (&le;150 KB), and optional voice intro. Long-Term accounts also store an email address for authentication and recovery.</li>
+      <li><strong>Device Identifier Hash:</strong> A salted cryptographic hash used solely to support device-linked temporary accounts and enforce safety bans.</li>
+      <li><strong>Location Data (Optional):</strong> Only when you grant location permission for <em>Nearby</em> discovery, rounded approximate coordinates (~1 km) are used to show approximate distance. Exact GPS coordinates are never shown publicly.</li>
+      <li><strong>Messages &amp; Media:</strong> Text messages, replies, GIFs, voice notes, photos, videos, and documents sent in 1:1 chats, Friends, Close Friends, Groups, or Party Halls. One-to-one chat media uses end-to-end encryption (ECDH + AES-256-GCM) during relay.</li>
+      <li><strong>Party Buddys! Verification Data (Optional Feature):</strong> Users who choose to enroll in or organize events inside <em>Party Buddys!</em> submit mandatory legal details, a recent photograph, and (for Organizers) government-issued ID proof and event permissions, stored privately with restricted access.</li>
+      <li><strong>Advertising &amp; Purchases:</strong> Google AdMob may process device/advertising identifiers subject to your consent choice. Google Play Billing handles Stranger Chat Plus purchases; purchase tokens are verified server-side.</li>
+      <li><strong>Crash Diagnostics (Opt-In):</strong> Crash reports are sent only if you explicitly approve opening your email app to send the technical report.</li>
     </ul>
 
     <h2>2. How We Use Information</h2>
     <ul>
-      <li>Match you with available online users globally or nearby, and deliver messages, media, and calls.</li>
-      <li>Preserve account continuity (Short-Term device recovery &amp; Long-Term email login).</li>
-      <li>Verify subscription entitlements and prevent fraud or ban evasion.</li>
-      <li>Detect and restrict harassment, spam, CSAM, drug/human trafficking, prostitution promotion, and other illegal activity.</li>
-      <li>Deliver offline message notifications strictly if you opt in and grant OS notification permission.</li>
+      <li>Provide live matching, free language/country filters, Nearby discovery, Daily Cards, Friends, Close Friends, Groups, Party Halls, and 1:1 audio/video calling.</li>
+      <li>Maintain community safety, enforce our zero-tolerance policy against illegal content (including CSAM, human trafficking, drug trafficking, and exploitation), investigate user reports, and comply with valid legal requests.</li>
+      <li>Manage Stranger Chat Plus entitlements, Match History (exclusively for Plus subscribers, with mutually blocked matches excluded), and ad delivery.</li>
     </ul>
 
-    <h2>3. Retention &amp; Deletion</h2>
+    <h2>3. Retention &amp; Automatic Deletion</h2>
     <ul>
-      <li>Chat media and documents expire automatically after <strong>48 hours</strong>.</li>
-      <li>Inactive accounts with no login for <strong>60 days</strong> may be deleted by administration.</li>
-      <li>You can delete your account and personal data anytime in-app via <strong>Settings → Delete Account &amp; Data</strong>, or via our <a href="account-deletion.html">Account Deletion Instructions</a>.</li>
-      <li>Restricted legal/safety violation records (CSAM, trafficking, serious crimes) may be retained in an isolated admin-only forensic archive as required by applicable law.</li>
+      <li><strong>Media Expiry:</strong> Photos, videos, GIFs, voice notes, PDFs, and documents expire automatically after <strong>24 hours</strong> across chats, Close Friends, and Groups.</li>
+      <li><strong>Message Retention:</strong> Standard messages older than <strong>7 days</strong> are purged automatically unless pinned inside a group.</li>
+      <li><strong>Group Incognito Mode:</strong> Incognito messages and media are permanently wiped once Incognito Mode ends.</li>
+      <li><strong>Inactive Accounts:</strong> Accounts inactive for 60 days may be deleted automatically.</li>
+      <li><strong>Safety &amp; Legal Holds:</strong> Snapshots tied to active safety reports, permanent bans, or valid law-enforcement requests may be retained as legally required.</li>
     </ul>
 
-    <h2>4. Security</h2>
-    <p>All network traffic is strictly encrypted over HTTPS/TLS (cleartext HTTP is disabled). Authentication tokens and local encryption keys are protected with hardware-backed Android Keystore AES-256-GCM encryption, screenshots/screen recording are blocked inside Stranger Chat (<code>FLAG_SECURE</code>), and cloud backup / device transfer of sensitive app data is disabled.</p>
+    <h2>4. Account &amp; Data Deletion</h2>
+    <p>You can permanently delete your account and associated data directly inside the app via <strong>Settings &rarr; Delete Account &amp; All Database Data</strong> (type <code>DELETE</code> to confirm). You may also request deletion by emailing <a href="mailto:winterapplications@gmail.com">winterapplications@gmail.com</a> with your account details.</p>
 
-    <h2>5. Zero Tolerance for CSAM &amp; Illegal Activity</h2>
-    <p>See our full <a href="child-safety-standards.html">Child Safety Standards (CSAM Policy)</a>. Sharing CSAM, child exploitation, drug trafficking, human trafficking, or prostitution promotion results in immediate account/device restriction and potential reporting to competent authorities under legal obligation.</p>
-
-    <h2>6. Children's Privacy</h2>
-    <p>Stranger Chat is strictly for adults aged <strong>18 years and older</strong>. We do not knowingly collect data from anyone under 18.</p>
-
-    <h2>7. Third-Party Services</h2>
+    <h2>5. Third-Party Services &amp; Attribution</h2>
     <ul>
-      <li><strong>Supabase</strong> (authentication, Postgres database, encrypted private storage, realtime signaling).</li>
-      <li><strong>Brevo SMTP</strong> (transactional 8-digit OTP password reset emails for Long-Term accounts).</li>
-      <li><strong>Google Play Billing</strong> (for Stranger Chat Plus passes once activated in Play Store).</li>
-      <li><strong>Google AdMob</strong> (displays small bottom banner ads across browsing/matching screens for all users and frequency-capped skippable ads every 12 random skips for free users; may collect Advertising ID, device info, approximate location, and ad-interaction diagnostics).</li>
+      <li><strong>Supabase:</strong> Authentication, database, and encrypted file storage.</li>
+      <li><strong>Google AdMob &amp; UMP:</strong> Advertising and user privacy consent management.</li>
+      <li><strong>Google Play Billing:</strong> In-app purchase processing for Stranger Chat Plus passes.</li>
+      <li><strong>Google ML Kit:</strong> On-device text translation (runs locally on your phone).</li>
+      <li><strong>Freepik Attribution:</strong> Certain illustrated character avatar graphics used in Stranger Chat are designed by <a href="https://www.freepik.com" target="_blank" rel="noopener noreferrer">Freepik</a> (www.freepik.com) and used with attribution under the applicable Freepik license terms.</li>
     </ul>
 
-    <h2>8. Contact &amp; Grievance Officer</h2>
-    <p>For privacy requests, appeals, data deletion, or legal/grievance inquiries, contact:<br />
-      <strong>M/s. WinterApplications</strong><br />
-      Email: <a href="mailto:winterapplications@gmail.com">winterapplications@gmail.com</a><br />
-      Or open the in-app <strong>Help &amp; Support</strong> chat inside Settings.
-    </p>
-  </div>
+    <h2>6. Zero-Tolerance Safety &amp; Intellectual Property</h2>
+    <p>Sharing child sexual abuse material (CSAM), drug trafficking, human trafficking, non-consensual sexual content, harassment, or illegal activity is strictly prohibited and results in permanent account/device bans and potential disclosure to competent law-enforcement authorities.</p>
+    <p>All app software, trademarks, UI design, and original content are the exclusive intellectual property of <strong>M/s. WinterApplications</strong>.</p>
+
+    <h2>7. Contact &amp; Grievance Officer</h2>
+    <p>For privacy inquiries, data deletion requests, safety reports, or grievances, contact <strong>M/s. WinterApplications</strong> via the in-app Help &amp; Support chat or email:<br />
+    <a href="mailto:winterapplications@gmail.com">winterapplications@gmail.com</a></p>
+
+    <footer>
+      &copy; 2026 M/s. WinterApplications. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
