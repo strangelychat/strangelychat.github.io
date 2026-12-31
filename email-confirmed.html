@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Email Confirmation — Stranger Chat</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+      color: #1e293b;
+      background: linear-gradient(135deg, #fff1f2 0%, #eef2ff 100%);
+    }
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+    }
+    .badge {
+      width: 68px;
+      height: 68px;
+      border-radius: 20px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 700;
+      background: #dcfce7;
+      color: #15803d;
+    }
+    .badge.warn {
+      background: #fef3c7;
+      color: #b45309;
+    }
+    h1 {
+      color: #0f172a;
+      margin: 0 0 10px;
+      font-size: 1.55rem;
+      line-height: 1.25;
+    }
+    p {
+      color: #475569;
+      margin: 0 0 18px;
+      line-height: 1.6;
+      font-size: 0.98rem;
+    }
+    .steps {
+      text-align: left;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 20px 0 24px;
+      font-size: 0.92rem;
+      color: #334155;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .steps li + li { margin-top: 6px; }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff5f6d, #7c5cff);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 24px;
+      border-radius: 12px;
+    }
+    .footer {
+      margin-top: 22px;
+      font-size: 0.82rem;
+      color: #64748b;
+    }
+    .footer a { color: #4f46e5; text-decoration: none; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div id="state-success">
+      <div class="badge" aria-hidden="true">✓</div>
+      <h1>Email Confirmed!</h1>
+      <p>Your <strong>Stranger Chat</strong> email address has been verified successfully.</p>
+      <div class="steps">
+        <ol>
+          <li>Close this browser tab.</li>
+          <li>Open the <strong>Stranger Chat</strong> app on your phone.</li>
+          <li>Tap <strong>Sign In</strong> and enter your email and password.</li>
+        </ol>
+      </div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.winterapplications.strangerchat">Open Stranger Chat on Google Play</a>
+    </div>
+
+    <div id="state-expired" class="hidden">
+      <div class="badge warn" aria-hidden="true">!</div>
+      <h1>Link Already Used or Expired</h1>
+      <p>This confirmation link has already been used or has expired (some email apps automatically preview links once).</p>
+      <div class="steps">
+        <ol>
+          <li>Open the <strong>Stranger Chat</strong> app and try tapping <strong>Sign In</strong> with your email and password — your account is likely already confirmed.</li>
+          <li>If sign-in says your email is not confirmed, create your account again or contact support below.</li>
+        </ol>
+      </div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.winterapplications.strangerchat">Open Stranger Chat on Google Play</a>
+    </div>
+
+    <p class="footer">
+      Owned by <strong>M/s. WinterApplications</strong> ·
+      <a href="privacy-policy.html">Privacy Policy</a> ·
+      <a href="mailto:winterapplications@gmail.com">Support</a>
+    </p>
+  </div>
+
+  <script>
+    (function () {
+      var combined = (window.location.hash || '') + '&' + (window.location.search || '');
+      if (/[#?&](error|error_code|error_description)=/i.test(combined)) {
+        document.getElementById('state-success').classList.add('hidden');
+        document.getElementById('state-expired').classList.remove('hidden');
+      }
+      if (window.location.hash && /access_token|refresh_token|error/i.test(window.location.hash)) {
+        try {
+          window.history.replaceState(null, document.title, window.location.pathname);
+        } catch (e) {}
+      }
+    })();
+  </script>
+</body>
+</html>
